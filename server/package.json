@@ -1,0 +1,34 @@
+{
+  "name": "campus-companion-server",
+  "version": "1.0.0",
+  "description": "Backend server for Campus Companion - Student Support Platform",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "nodemon src/index.js",
+    "start": "node src/index.js",
+    "seed:courses": "node src/seedCourses.js",
+    "seed:resources": "node src/seed/seedResources.js"
+  },
+  "keywords": [
+    "mern",
+    "student",
+    "support",
+    "platform"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cloudinary": "^2.8.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.0.3",
+    "multer": "^2.0.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}

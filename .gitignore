@@ -1,0 +1,30 @@
+# Node / React
+*/node_modules/
+dist/
+build/
+.cache/
+.next/
+out/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Env files
+.env
+.env.local
+.env.development
+.env.production
+.env.test
+
+# VS Code
+.vscode/
+
+# Python (agar kuch backend ho)
+__pycache__/
+*.pyc
+.env/
+venv/
+.envrc
